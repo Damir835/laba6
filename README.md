@@ -38,7 +38,10 @@
 
 ### Тестирование
 
-*(вставить скриншот вывода пункта 1 меню)*
+<img width="604" height="637" alt="image" src="https://github.com/user-attachments/assets/9c8eb4e4-52e7-4856-b54c-ba2b4cd21676" />
+
+<img width="477" height="779" alt="image2" src="https://github.com/user-attachments/assets/61039f0b-917a-48e8-bd0e-50701f7e2ab6" />
+
 
 ---
 
