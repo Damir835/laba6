@@ -90,7 +90,11 @@
 
 ### Тестирование
 
-*(вставить скриншот вывода пункта 3 меню)*
+<img width="595" height="464" alt="1" src="https://github.com/user-attachments/assets/675a9910-dc93-4951-b768-6acd16cc51c3" />
+<img width="690" height="622" alt="2" src="https://github.com/user-attachments/assets/c3832402-58f1-421d-8e39-f75895d74fbd" />
+<img width="493" height="150" alt="3" src="https://github.com/user-attachments/assets/baf9ae1e-726f-47a6-a1fc-72934e80a01b" />
+<img width="521" height="376" alt="4" src="https://github.com/user-attachments/assets/416c9618-22ce-42e4-85c2-062842027360" />
+
 
 ---
 
