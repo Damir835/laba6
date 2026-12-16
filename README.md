@@ -129,7 +129,17 @@
 
 ### Тестирование
 
-*(вставить скриншот вывода пункта 4 меню)*
+Дек int:
+<img width="685" height="591" alt="1" src="https://github.com/user-attachments/assets/fe2b0371-ec0d-4f19-bc58-c1f9dc5f99e0" />
+<img width="558" height="612" alt="2" src="https://github.com/user-attachments/assets/2e270c23-7396-44d0-be8e-25e0c51699da" />
+<img width="600" height="734" alt="3" src="https://github.com/user-attachments/assets/4555e956-ef49-4199-b011-362da242e50a" />
+<img width="531" height="523" alt="4" src="https://github.com/user-attachments/assets/65b2b1ea-7c42-4f51-a749-deeb48796328" />
+
+
+Дек string
+
+
+Дек Record
 
 ---
 
@@ -142,12 +152,3 @@
 - `input.h` / `input.cpp` — функции проверяемого ввода (`readLine`, `readFiniteDouble`, `readNonNegativeDouble`, `readInt`).
 - `main.cpp` — меню и демонстрация всех четырёх заданий.
 - `CMakeLists.txt` — конфигурация сборки (C++17, предупреждения `/W4 /utf-8` для MSVC или `-Wall -Wextra -Wpedantic` для GCC/Clang).
-
-Сборка:
-
-```bash
-cmake -S . -B build
-cmake --build build
-./build/lab6_variant6
-
-
