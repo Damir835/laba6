@@ -1,3 +1,4 @@
+<img width="544" height="395" alt="1" src="https://github.com/user-attachments/assets/999c882f-0160-4f39-877c-ca61c70cbb73" />
 # Лабораторная работа №6
 
 **Студент:** Касимов Дамир Анатольевич  
@@ -138,8 +139,19 @@
 
 Дек string
 
+<img width="544" height="395" alt="1" src="https://github.com/user-attachments/assets/326304f4-d774-4758-9aea-8597717b9384" />
+<img width="723" height="633" alt="2" src="https://github.com/user-attachments/assets/35e83d71-a83d-4d1a-87bd-4a8aa4b44766" />
+<img width="720" height="517" alt="3" src="https://github.com/user-attachments/assets/ddd6e1e9-a23f-494a-ac42-f38575217b48" />
+<img width="603" height="471" alt="4" src="https://github.com/user-attachments/assets/5e169726-6c61-41ed-94cc-b77c4d6d11c3" />
 
 Дек Record
+
+<img width="1342" height="639" alt="1" src="https://github.com/user-attachments/assets/7cd58a24-5202-42ac-b98a-656c4496bdcd" />
+<img width="1183" height="390" alt="2" src="https://github.com/user-attachments/assets/191ba33c-908a-4c8b-93fc-e90dc181700b" />
+<img width="1197" height="671" alt="3" src="https://github.com/user-attachments/assets/6561f62b-aa5c-4da5-b696-4738f025643f" />
+<img width="1210" height="565" alt="4" src="https://github.com/user-attachments/assets/9d57bddc-6a67-4ab7-9ade-b07b031c2e94" />
+<img width="714" height="315" alt="5" src="https://github.com/user-attachments/assets/80200ed9-aabe-47c4-bde5-722b78fff571" />
+
 
 ---
 
