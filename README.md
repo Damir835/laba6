@@ -63,7 +63,12 @@
 
 ### Тестирование
 
-*(вставить скриншот вывода пункта 2 меню)*
+<img width="610" height="756" alt="1" src="https://github.com/user-attachments/assets/0ec478ad-003d-4d5f-9604-3684d6f5c952" />
+<img width="691" height="760" alt="2" src="https://github.com/user-attachments/assets/0a267d71-521d-4842-b8a5-37785e225970" />
+<img width="514" height="661" alt="3" src="https://github.com/user-attachments/assets/8d04d3bd-3d3e-4be8-9c92-b8a2ed2fc508" />
+<img width="540" height="673" alt="4" src="https://github.com/user-attachments/assets/41e8d5fa-da67-442d-923b-eb836b5dfb25" />
+<img width="418" height="136" alt="5" src="https://github.com/user-attachments/assets/ed0b8410-fe13-41b3-a228-6863ebbccad4" />
+
 
 ---
 
