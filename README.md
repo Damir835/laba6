@@ -1,4 +1,3 @@
-<img width="544" height="395" alt="1" src="https://github.com/user-attachments/assets/999c882f-0160-4f39-877c-ca61c70cbb73" />
 # Лабораторная работа №6
 
 **Студент:** Касимов Дамир Анатольевич  
